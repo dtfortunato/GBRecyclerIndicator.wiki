@@ -1,12 +1,12 @@
 Welcome to the GBRecyclerIndicator wiki!
 # How to import dependency
 
-On root `build.gradle` file add this line:
+On root change the file `build.gradle` and add this line on repositories:
 
 `allprojects {`
     `repositories {`
         `jcenter()`
-       `maven { url "https://jitpack.io" }`
+        `maven { url "https://jitpack.io" }`
     `}`
 `}`
 
